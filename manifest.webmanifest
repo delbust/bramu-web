@@ -1,0 +1,24 @@
+{
+  "name": "Bramu · Previsión de surf",
+  "short_name": "Bramu",
+  "description": "A qué hora salgo, y cuánto se equivoca la previsión",
+  "start_url": "/bramu-web/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0F16",
+  "theme_color": "#0D0F16",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/bramu-web/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    },
+    {
+      "src": "/bramu-web/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
